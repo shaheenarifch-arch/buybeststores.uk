@@ -65,5 +65,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "how to store a folding treadmill in small room",
+    "title": "How to Store a Folding Treadmill in Small Room",
+    "description": "Learn how to store a folding treadmill in small room spaces safely: where to put it, how to fold and lock it, and fixes for common storage problems.",
+    "file": "how-to-store-a-folding-treadmill-in-small-room.html",
+    "date": "2026-12-06",
+    "archetype": "how_to",
+    "archetype_confidence": 0.95,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
