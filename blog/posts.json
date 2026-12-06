@@ -79,5 +79,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "quiet folding treadmill for upstairs flat",
+    "title": "Quiet Folding Treadmill for Upstairs Flat: Noise Fixes",
+    "description": "Quiet folding treadmill for upstairs flat: why walking pads still thump, how to reduce noise and vibration, and when to rethink your setup for neighbours.",
+    "file": "quiet-folding-treadmill-for-upstairs-flat.html",
+    "date": "2026-12-06",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
