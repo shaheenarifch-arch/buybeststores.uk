@@ -93,5 +93,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "how to set up electric standing desk at home",
+    "title": "How to Set Up Electric Standing Desk at Home: Steps",
+    "description": "Learn how to set up electric standing desk at home: what you need, assembly steps, safety checks, common mistakes and fixes for desks that will not move.",
+    "file": "how-to-set-up-electric-standing-desk-at-home.html",
+    "date": "2026-12-14",
+    "archetype": "how_to",
+    "archetype_confidence": 0.73,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
