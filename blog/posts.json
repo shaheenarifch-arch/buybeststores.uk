@@ -117,5 +117,19 @@
     "archetype": "best_products",
     "risk_level": "low",
     "requires_human_review": false
+  },
+  {
+    "keyword": "compare DeerRun X20 and A1 Pro treadmills",
+    "title": "Compare DeerRun X20 and A1 Pro Treadmills: Key Differences",
+    "description": "Compare DeerRun X20 and A1 Pro treadmills on listed incline, top speed, weight capacity and folding, with scenarios and checks before you buy.",
+    "file": "compare-deerrun-x20-and-a1-pro-treadmills.html",
+    "date": "2026-12-18",
+    "archetype": "comparison",
+    "archetype_confidence": 0.88,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.72
   }
 ]
