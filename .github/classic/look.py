@@ -33,6 +33,7 @@ else:
 FOOT = ('<footer class="fs-footer"><div class="fs-strip"><p class="cl-flinks"><a href="/">Home</a><a href="/blog/">Guides</a><a href="/about/">About</a>'
         '<a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure/">Affiliate disclosure</a></p></div>'
         '<p class="fs-disclosure">Affiliate disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>@BADGE@</footer>')
+FULL_ONLY = {"1257824", "1257954", "1263143", "1243163"}  # shop photos with no small copy (checked Dec 31, 2026)
 STORES = {"de", "at", "cz", "sk", "hu", "ro", "pl", "fr", "sp", "uk", "us", "uae"}
 NO_LOOK = {"index.html", "images/gaming/index.html"}  # own design: only the picture fixes apply
 
@@ -85,7 +86,10 @@ def pictures(s):
     """Right-sized shop photos and a description on every picture."""
     def one(m):
         t = m[0]
-        t = re.sub(r'(cdn\.lunzo\.cz/content/images/product/)original/(?:[^"]*_)?(\d+)\.\w+"', r'\1list/\2.jpg"', t)
+        # Lunzo keeps a 512 px copy of nearly every photo. If one is missing, the browser falls back to the full one.
+        o = re.search(r'src="(https://cdn\.lunzo\.cz/content/images/product/)original/((?:[^"]*_)?(\d+)\.\w+)"', t)
+        if o and o[3] not in FULL_ONLY and "onerror" not in t:
+            t = t.replace(o[0], f'src="{o[1]}list/{o[3]}.jpg" onerror="this.onerror=null;this.src=\'{o[1]}original/{o[2]}\'"')
         u = re.search(r'src="(https://cdn\.shopify\.com/[^"]*)"', t)
         if u and not re.search(r"[?&;]width=", u[1]):
             w = 1200 if "fetchpriority" in t else 480
