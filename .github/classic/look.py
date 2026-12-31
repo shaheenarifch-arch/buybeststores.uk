@@ -33,7 +33,7 @@ else:
 FOOT = ('<footer class="fs-footer"><div class="fs-strip"><p class="cl-flinks"><a href="/">Home</a><a href="/blog/">Guides</a><a href="/about/">About</a>'
         '<a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure/">Affiliate disclosure</a></p></div>'
         '<p class="fs-disclosure">Affiliate disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>@BADGE@</footer>')
-FULL_ONLY = {"1257824", "1257954", "1263143", "1243163"}  # shop photos with no small copy (checked Dec 31, 2026)
+FULL_ONLY = {"1243163"}  # shop photo with no small copy (checked Dec 31, 2026)
 STORES = {"de", "at", "cz", "sk", "hu", "ro", "pl", "fr", "sp", "uk", "us", "uae"}
 NO_LOOK = {"index.html", "images/gaming/index.html"}  # own design: only the picture fixes apply
 
