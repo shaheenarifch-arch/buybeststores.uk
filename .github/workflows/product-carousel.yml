@@ -66,6 +66,10 @@ jobs:
               changed += 1
           print("pages updated:", changed)
           PY
+      - name: Give new pages the classic look
+        # Keeps blog posts added by the bot in the site's look. Pages that have it are skipped.
+        # Colours, type and spacing: assets/classic/pages.css. Help: https://docs.github.com/en/actions
+        run: python3 .github/classic/look.py
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
