@@ -1,0 +1,5 @@
+# Browser caching on Cloudflare Pages. Help: https://developers.cloudflare.com/pages/configuration/headers/
+/assets/classic/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=604800
